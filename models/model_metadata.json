@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "trained_at": "2026-11-28T15:05:39.759269+00:00",
+  "trained_at": "2026-11-28T15:43:44.594599+00:00",
   "feature_columns": [
     "home_elo",
     "away_elo",
@@ -37,13 +37,13 @@
   "test_n": 3212,
   "test_range": "2024-01-01 to 2026-11-17",
   "holdout_metrics": {
-    "accuracy": 0.5816,
-    "macro_f1": 0.5238,
-    "draw_recall": 0.2836,
-    "log_loss": 0.8683,
-    "brier_score": 0.5098,
-    "ece": 0.0162,
-    "home_goals_mae": 1.0372,
-    "away_goals_mae": 0.8618
+    "accuracy": 0.5819,
+    "macro_f1": 0.525,
+    "draw_recall": 0.2917,
+    "log_loss": 0.8686,
+    "brier_score": 0.5101,
+    "ece": 0.0169,
+    "home_goals_mae": 1.0363,
+    "away_goals_mae": 0.862
   }
 }
