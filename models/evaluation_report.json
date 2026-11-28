@@ -1,0 +1,1519 @@
+{
+  "generated_at": "2026-11-28T15:05:39.759269+00:00",
+  "data_splits": {
+    "modern_start": "1990-01-01",
+    "train_range": "1990-01-12 to 2021-12-31",
+    "val_range": "2022-01-01 to 2023-12-16",
+    "test_range": "2024-01-01 to 2026-11-17",
+    "train_n": 27728,
+    "val_n": 2034,
+    "test_n": 3212
+  },
+  "feature_columns": [
+    "home_elo",
+    "away_elo",
+    "elo_diff",
+    "abs_elo_diff",
+    "home_elo_win_prob",
+    "home_elo_trend",
+    "away_elo_trend",
+    "home_form",
+    "away_form",
+    "form_diff",
+    "neutral",
+    "home_avg_goals_scored",
+    "away_avg_goals_scored",
+    "home_avg_goals_conceded",
+    "away_avg_goals_conceded",
+    "goal_attack_diff",
+    "goal_defense_diff",
+    "h2h_home_wins",
+    "h2h_away_wins",
+    "h2h_draws",
+    "h2h_diff",
+    "home_advantage",
+    "away_advantage",
+    "venue_diff"
+  ],
+  "classifier_comparison": {
+    "random_forest_baseline": {
+      "val_raw": {
+        "accuracy": 0.5556,
+        "macro_precision": 0.5111,
+        "macro_recall": 0.5134,
+        "macro_f1": 0.5116,
+        "per_class_f1": {
+          "home_win": 0.6734,
+          "draw": 0.2848,
+          "away_win": 0.5766
+        },
+        "draw_recall": 0.2931,
+        "log_loss": 0.9267,
+        "brier_score": 0.5476,
+        "ece": 0.0393,
+        "confusion_matrix": [
+          [
+            636,
+            206,
+            138
+          ],
+          [
+            165,
+            131,
+            151
+          ],
+          [
+            108,
+            136,
+            363
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.6996699669966997,
+            "recall": 0.6489795918367347,
+            "f1-score": 0.6733721545791425,
+            "support": 980.0
+          },
+          "Draw": {
+            "precision": 0.2769556025369979,
+            "recall": 0.2930648769574944,
+            "f1-score": 0.2847826086956522,
+            "support": 447.0
+          },
+          "Away Win": {
+            "precision": 0.5567484662576687,
+            "recall": 0.5980230642504119,
+            "f1-score": 0.5766481334392375,
+            "support": 607.0
+          },
+          "accuracy": 0.5555555555555556,
+          "macro avg": {
+            "precision": 0.5111246785971221,
+            "recall": 0.5133558443482137,
+            "f1-score": 0.511600965571344,
+            "support": 2034.0
+          },
+          "weighted avg": {
+            "precision": 0.5641209641146552,
+            "recall": 0.5555555555555556,
+            "f1-score": 0.5591091222085218,
+            "support": 2034.0
+          }
+        }
+      },
+      "val_calibrated": {
+        "accuracy": 0.5929,
+        "macro_precision": 0.4658,
+        "macro_recall": 0.4888,
+        "macro_f1": 0.4355,
+        "per_class_f1": {
+          "home_win": 0.7166,
+          "draw": 0.013,
+          "away_win": 0.5768
+        },
+        "draw_recall": 0.0067,
+        "log_loss": 0.9004,
+        "brier_score": 0.5272,
+        "ece": 0.0212,
+        "confusion_matrix": [
+          [
+            833,
+            5,
+            142
+          ],
+          [
+            280,
+            3,
+            164
+          ],
+          [
+            232,
+            5,
+            370
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.6193308550185873,
+            "recall": 0.85,
+            "f1-score": 0.7165591397849462,
+            "support": 980.0
+          },
+          "Draw": {
+            "precision": 0.23076923076923078,
+            "recall": 0.006711409395973154,
+            "f1-score": 0.013043478260869565,
+            "support": 447.0
+          },
+          "Away Win": {
+            "precision": 0.5473372781065089,
+            "recall": 0.6095551894563427,
+            "f1-score": 0.5767731878409976,
+            "support": 607.0
+          },
+          "accuracy": 0.5929203539823009,
+          "macro avg": {
+            "precision": 0.46581245463144233,
+            "recall": 0.48875553295077195,
+            "f1-score": 0.4354586019622711,
+            "support": 2034.0
+          },
+          "weighted avg": {
+            "precision": 0.5124541847997603,
+            "recall": 0.5929203539823009,
+            "f1-score": 0.5202358489632947,
+            "support": 2034.0
+          }
+        }
+      },
+      "test_raw": {
+        "accuracy": 0.5769,
+        "macro_precision": 0.5215,
+        "macro_recall": 0.5271,
+        "macro_f1": 0.5237,
+        "per_class_f1": {
+          "home_win": 0.7035,
+          "draw": 0.269,
+          "away_win": 0.5988
+        },
+        "draw_recall": 0.2551,
+        "log_loss": 0.8941,
+        "brier_score": 0.5278,
+        "ece": 0.0485,
+        "confusion_matrix": [
+          [
+            1077,
+            274,
+            179
+          ],
+          [
+            297,
+            188,
+            252
+          ],
+          [
+            158,
+            199,
+            588
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.7030026109660574,
+            "recall": 0.703921568627451,
+            "f1-score": 0.7034617896799478,
+            "support": 1530.0
+          },
+          "Draw": {
+            "precision": 0.2844175491679274,
+            "recall": 0.25508819538670285,
+            "f1-score": 0.26895565092989987,
+            "support": 737.0
+          },
+          "Away Win": {
+            "precision": 0.577036310107949,
+            "recall": 0.6222222222222222,
+            "f1-score": 0.5987780040733197,
+            "support": 945.0
+          },
+          "accuracy": 0.5768991282689913,
+          "macro avg": {
+            "precision": 0.5214854900806446,
+            "recall": 0.5270773287454588,
+            "f1-score": 0.5237318148943891,
+            "support": 3212.0
+          },
+          "weighted avg": {
+            "precision": 0.5698969618825784,
+            "recall": 0.5768991282689913,
+            "f1-score": 0.572964528890082,
+            "support": 3212.0
+          }
+        }
+      },
+      "test_calibrated": {
+        "accuracy": 0.6077,
+        "macro_precision": 0.471,
+        "macro_recall": 0.5078,
+        "macro_f1": 0.4494,
+        "per_class_f1": {
+          "home_win": 0.7317,
+          "draw": 0.0106,
+          "away_win": 0.6059
+        },
+        "draw_recall": 0.0054,
+        "log_loss": 0.8783,
+        "brier_score": 0.5135,
+        "ece": 0.0295,
+        "confusion_matrix": [
+          [
+            1343,
+            7,
+            180
+          ],
+          [
+            466,
+            4,
+            267
+          ],
+          [
+            332,
+            8,
+            605
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.6272769733769267,
+            "recall": 0.8777777777777778,
+            "f1-score": 0.7316807409425224,
+            "support": 1530.0
+          },
+          "Draw": {
+            "precision": 0.21052631578947367,
+            "recall": 0.005427408412483039,
+            "f1-score": 0.010582010582010581,
+            "support": 737.0
+          },
+          "Away Win": {
+            "precision": 0.5750950570342205,
+            "recall": 0.6402116402116402,
+            "f1-score": 0.6059088632949424,
+            "support": 945.0
+          },
+          "accuracy": 0.6077210460772104,
+          "macro avg": {
+            "precision": 0.47096611540020694,
+            "recall": 0.5078056088006336,
+            "f1-score": 0.4493905382731585,
+            "support": 3212.0
+          },
+          "weighted avg": {
+            "precision": 0.5163002779890655,
+            "recall": 0.6077210460772104,
+            "f1-score": 0.5292199101042098,
+            "support": 3212.0
+          }
+        }
+      }
+    },
+    "logistic_regression": {
+      "val_raw": {
+        "accuracy": 0.5939,
+        "macro_precision": 0.4615,
+        "macro_recall": 0.4898,
+        "macro_f1": 0.4438,
+        "per_class_f1": {
+          "home_win": 0.7181,
+          "draw": 0.0329,
+          "away_win": 0.5806
+        },
+        "draw_recall": 0.0179,
+        "log_loss": 0.8898,
+        "brier_score": 0.5218,
+        "ece": 0.0197,
+        "confusion_matrix": [
+          [
+            838,
+            16,
+            126
+          ],
+          [
+            287,
+            8,
+            152
+          ],
+          [
+            229,
+            16,
+            362
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.6189069423929099,
+            "recall": 0.8551020408163266,
+            "f1-score": 0.7180805484147387,
+            "support": 980.0
+          },
+          "Draw": {
+            "precision": 0.2,
+            "recall": 0.017897091722595078,
+            "f1-score": 0.03285420944558522,
+            "support": 447.0
+          },
+          "Away Win": {
+            "precision": 0.565625,
+            "recall": 0.5963756177924218,
+            "f1-score": 0.5805934242181235,
+            "support": 607.0
+          },
+          "accuracy": 0.5939036381514258,
+          "macro avg": {
+            "precision": 0.4615106474643033,
+            "recall": 0.48979158344378115,
+            "f1-score": 0.4438427273594825,
+            "support": 2034.0
+          },
+          "weighted avg": {
+            "precision": 0.510945515508875,
+            "recall": 0.5939036381514258,
+            "f1-score": 0.5264626241735603,
+            "support": 2034.0
+          }
+        }
+      },
+      "val_calibrated": {
+        "accuracy": 0.5964,
+        "macro_precision": 0.5018,
+        "macro_recall": 0.4903,
+        "macro_f1": 0.4346,
+        "per_class_f1": {
+          "home_win": 0.7184,
+          "draw": 0.0044,
+          "away_win": 0.5808
+        },
+        "draw_recall": 0.0022,
+        "log_loss": 0.8968,
+        "brier_score": 0.5251,
+        "ece": 0.0332,
+        "confusion_matrix": [
+          [
+            842,
+            1,
+            137
+          ],
+          [
+            286,
+            1,
+            160
+          ],
+          [
+            236,
+            1,
+            370
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.6173020527859238,
+            "recall": 0.8591836734693877,
+            "f1-score": 0.7184300341296929,
+            "support": 980.0
+          },
+          "Draw": {
+            "precision": 0.3333333333333333,
+            "recall": 0.0022371364653243847,
+            "f1-score": 0.0044444444444444444,
+            "support": 447.0
+          },
+          "Away Win": {
+            "precision": 0.5547226386806596,
+            "recall": 0.6095551894563427,
+            "f1-score": 0.5808477237048666,
+            "support": 607.0
+          },
+          "accuracy": 0.5963618485742379,
+          "macro avg": {
+            "precision": 0.5017860082666389,
+            "recall": 0.49032533313035165,
+            "f1-score": 0.4345740674263346,
+            "support": 2034.0
+          },
+          "weighted avg": {
+            "precision": 0.5362205768974266,
+            "recall": 0.5963618485742379,
+            "f1-score": 0.520463455458515,
+            "support": 2034.0
+          }
+        }
+      },
+      "test_raw": {
+        "accuracy": 0.6074,
+        "macro_precision": 0.4947,
+        "macro_recall": 0.5073,
+        "macro_f1": 0.4588,
+        "per_class_f1": {
+          "home_win": 0.7333,
+          "draw": 0.0425,
+          "away_win": 0.6007
+        },
+        "draw_recall": 0.0231,
+        "log_loss": 0.8682,
+        "brier_score": 0.5099,
+        "ece": 0.0181,
+        "confusion_matrix": [
+          [
+            1354,
+            22,
+            154
+          ],
+          [
+            468,
+            17,
+            252
+          ],
+          [
+            341,
+            24,
+            580
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.6259824318076745,
+            "recall": 0.8849673202614379,
+            "f1-score": 0.7332791768210127,
+            "support": 1530.0
+          },
+          "Draw": {
+            "precision": 0.2698412698412698,
+            "recall": 0.023066485753052916,
+            "f1-score": 0.0425,
+            "support": 737.0
+          },
+          "Away Win": {
+            "precision": 0.5882352941176471,
+            "recall": 0.6137566137566137,
+            "f1-score": 0.6007250129466598,
+            "support": 945.0
+          },
+          "accuracy": 0.6074097135740971,
+          "macro avg": {
+            "precision": 0.4946863319221972,
+            "recall": 0.5072634732570348,
+            "f1-score": 0.45883472992255747,
+            "support": 3212.0
+          },
+          "weighted avg": {
+            "precision": 0.5331595546326072,
+            "recall": 0.6074097135740971,
+            "f1-score": 0.535779818733108,
+            "support": 3212.0
+          }
+        }
+      },
+      "test_calibrated": {
+        "accuracy": 0.6087,
+        "macro_precision": 0.567,
+        "macro_recall": 0.5067,
+        "macro_f1": 0.4461,
+        "per_class_f1": {
+          "home_win": 0.7323,
+          "draw": 0.0027,
+          "away_win": 0.6033
+        },
+        "draw_recall": 0.0014,
+        "log_loss": 0.8782,
+        "brier_score": 0.5146,
+        "ece": 0.0373,
+        "confusion_matrix": [
+          [
+            1357,
+            0,
+            173
+          ],
+          [
+            472,
+            1,
+            264
+          ],
+          [
+            347,
+            1,
+            597
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.6236213235294118,
+            "recall": 0.8869281045751634,
+            "f1-score": 0.7323259579060982,
+            "support": 1530.0
+          },
+          "Draw": {
+            "precision": 0.5,
+            "recall": 0.0013568521031207597,
+            "f1-score": 0.0027063599458728013,
+            "support": 737.0
+          },
+          "Away Win": {
+            "precision": 0.5773694390715667,
+            "recall": 0.6317460317460317,
+            "f1-score": 0.6033350176856999,
+            "support": 945.0
+          },
+          "accuracy": 0.6086550435865504,
+          "macro avg": {
+            "precision": 0.5669969208669928,
+            "recall": 0.5066769961414387,
+            "f1-score": 0.4461224451792236,
+            "support": 3212.0
+          },
+          "weighted avg": {
+            "precision": 0.581648426190109,
+            "recall": 0.6086550435865504,
+            "f1-score": 0.5269629186143914,
+            "support": 3212.0
+          }
+        }
+      }
+    },
+    "hist_gradient_boosting": {
+      "val_raw": {
+        "accuracy": 0.5998,
+        "macro_precision": 0.5243,
+        "macro_recall": 0.4943,
+        "macro_f1": 0.4484,
+        "per_class_f1": {
+          "home_win": 0.7209,
+          "draw": 0.0423,
+          "away_win": 0.5821
+        },
+        "draw_recall": 0.0224,
+        "log_loss": 0.8951,
+        "brier_score": 0.5251,
+        "ece": 0.0222,
+        "confusion_matrix": [
+          [
+            850,
+            7,
+            123
+          ],
+          [
+            290,
+            10,
+            147
+          ],
+          [
+            238,
+            9,
+            360
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.6168359941944848,
+            "recall": 0.8673469387755102,
+            "f1-score": 0.720949957591179,
+            "support": 980.0
+          },
+          "Draw": {
+            "precision": 0.38461538461538464,
+            "recall": 0.02237136465324385,
+            "f1-score": 0.042283298097251586,
+            "support": 447.0
+          },
+          "Away Win": {
+            "precision": 0.5714285714285714,
+            "recall": 0.5930807248764415,
+            "f1-score": 0.582053354890865,
+            "support": 607.0
+          },
+          "accuracy": 0.599803343166175,
+          "macro avg": {
+            "precision": 0.5242933167461469,
+            "recall": 0.4942663427683985,
+            "f1-score": 0.4484288701930985,
+            "support": 2034.0
+          },
+          "weighted avg": {
+            "precision": 0.5522514720210495,
+            "recall": 0.599803343166175,
+            "f1-score": 0.5303529887451238,
+            "support": 2034.0
+          }
+        }
+      },
+      "val_calibrated": {
+        "accuracy": 0.6003,
+        "macro_precision": 0.4606,
+        "macro_recall": 0.4939,
+        "macro_f1": 0.438,
+        "per_class_f1": {
+          "home_win": 0.7225,
+          "draw": 0.0044,
+          "away_win": 0.5871
+        },
+        "draw_recall": 0.0022,
+        "log_loss": 0.8955,
+        "brier_score": 0.525,
+        "ece": 0.0118,
+        "confusion_matrix": [
+          [
+            846,
+            1,
+            133
+          ],
+          [
+            286,
+            1,
+            160
+          ],
+          [
+            230,
+            3,
+            374
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.6211453744493393,
+            "recall": 0.863265306122449,
+            "f1-score": 0.7224594363791631,
+            "support": 980.0
+          },
+          "Draw": {
+            "precision": 0.2,
+            "recall": 0.0022371364653243847,
+            "f1-score": 0.004424778761061947,
+            "support": 447.0
+          },
+          "Away Win": {
+            "precision": 0.56071964017991,
+            "recall": 0.6161449752883031,
+            "f1-score": 0.5871271585557299,
+            "support": 607.0
+          },
+          "accuracy": 0.6002949852507374,
+          "macro avg": {
+            "precision": 0.4606216715430831,
+            "recall": 0.49388247262535884,
+            "f1-score": 0.43800379123198496,
+            "support": 2034.0
+          },
+          "weighted avg": {
+            "precision": 0.5105601221974227,
+            "recall": 0.6002949852507374,
+            "f1-score": 0.5242744882011321,
+            "support": 2034.0
+          }
+        }
+      },
+      "test_raw": {
+        "accuracy": 0.6043,
+        "macro_precision": 0.4962,
+        "macro_recall": 0.504,
+        "macro_f1": 0.4524,
+        "per_class_f1": {
+          "home_win": 0.7283,
+          "draw": 0.0308,
+          "away_win": 0.598
+        },
+        "draw_recall": 0.0163,
+        "log_loss": 0.8701,
+        "brier_score": 0.5111,
+        "ece": 0.012,
+        "confusion_matrix": [
+          [
+            1348,
+            18,
+            164
+          ],
+          [
+            472,
+            12,
+            253
+          ],
+          [
+            352,
+            12,
+            581
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.6206261510128913,
+            "recall": 0.8810457516339869,
+            "f1-score": 0.7282549972987574,
+            "support": 1530.0
+          },
+          "Draw": {
+            "precision": 0.2857142857142857,
+            "recall": 0.016282225237449117,
+            "f1-score": 0.03080872913992298,
+            "support": 737.0
+          },
+          "Away Win": {
+            "precision": 0.5821643286573146,
+            "recall": 0.6148148148148148,
+            "f1-score": 0.5980442614513639,
+            "support": 945.0
+          },
+          "accuracy": 0.6042963885429639,
+          "macro avg": {
+            "precision": 0.49616825512816387,
+            "recall": 0.5040475972287503,
+            "f1-score": 0.45236932929668144,
+            "support": 3212.0
+          },
+          "weighted avg": {
+            "precision": 0.5324641127653532,
+            "recall": 0.6042963885429639,
+            "f1-score": 0.5299153195251436,
+            "support": 3212.0
+          }
+        }
+      },
+      "test_calibrated": {
+        "accuracy": 0.6071,
+        "macro_precision": 0.4471,
+        "macro_recall": 0.5069,
+        "macro_f1": 0.4462,
+        "per_class_f1": {
+          "home_win": 0.7301,
+          "draw": 0.0027,
+          "away_win": 0.6058
+        },
+        "draw_recall": 0.0014,
+        "log_loss": 0.8733,
+        "brier_score": 0.5127,
+        "ece": 0.0211,
+        "confusion_matrix": [
+          [
+            1342,
+            3,
+            185
+          ],
+          [
+            469,
+            1,
+            267
+          ],
+          [
+            335,
+            3,
+            607
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.625349487418453,
+            "recall": 0.8771241830065359,
+            "f1-score": 0.7301414581066377,
+            "support": 1530.0
+          },
+          "Draw": {
+            "precision": 0.14285714285714285,
+            "recall": 0.0013568521031207597,
+            "f1-score": 0.002688172043010753,
+            "support": 737.0
+          },
+          "Away Win": {
+            "precision": 0.5731822474032106,
+            "recall": 0.6423280423280423,
+            "f1-score": 0.6057884231536926,
+            "support": 945.0
+          },
+          "accuracy": 0.6070983810709838,
+          "macro avg": {
+            "precision": 0.4471296258929354,
+            "recall": 0.5069363591458996,
+            "f1-score": 0.4462060177677804,
+            "support": 3212.0
+          },
+          "weighted avg": {
+            "precision": 0.4992925447795707,
+            "recall": 0.6070983810709838,
+            "f1-score": 0.5266399980009633,
+            "support": 3212.0
+          }
+        }
+      }
+    },
+    "xgboost_classifier": {
+      "val_raw": {
+        "accuracy": 0.5988,
+        "macro_precision": 0.4976,
+        "macro_recall": 0.4944,
+        "macro_f1": 0.4489,
+        "per_class_f1": {
+          "home_win": 0.7204,
+          "draw": 0.0417,
+          "away_win": 0.5847
+        },
+        "draw_recall": 0.0224,
+        "log_loss": 0.8948,
+        "brier_score": 0.5252,
+        "ece": 0.0193,
+        "confusion_matrix": [
+          [
+            844,
+            11,
+            125
+          ],
+          [
+            288,
+            10,
+            149
+          ],
+          [
+            231,
+            12,
+            364
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.6192223037417461,
+            "recall": 0.8612244897959184,
+            "f1-score": 0.7204438753734529,
+            "support": 980.0
+          },
+          "Draw": {
+            "precision": 0.30303030303030304,
+            "recall": 0.02237136465324385,
+            "f1-score": 0.041666666666666664,
+            "support": 447.0
+          },
+          "Away Win": {
+            "precision": 0.5705329153605015,
+            "recall": 0.5996705107084019,
+            "f1-score": 0.5847389558232932,
+            "support": 607.0
+          },
+          "accuracy": 0.5988200589970502,
+          "macro avg": {
+            "precision": 0.4975951740441835,
+            "recall": 0.49442212171918803,
+            "f1-score": 0.4489498326211376,
+            "support": 2034.0
+          },
+          "weighted avg": {
+            "precision": 0.5352044654598236,
+            "recall": 0.5988200589970502,
+            "f1-score": 0.530775095403502,
+            "support": 2034.0
+          }
+        }
+      },
+      "val_calibrated": {
+        "accuracy": 0.5998,
+        "macro_precision": 0.5027,
+        "macro_recall": 0.4947,
+        "macro_f1": 0.4469,
+        "per_class_f1": {
+          "home_win": 0.7215,
+          "draw": 0.0339,
+          "away_win": 0.5851
+        },
+        "draw_recall": 0.0179,
+        "log_loss": 0.8973,
+        "brier_score": 0.5253,
+        "ece": 0.0152,
+        "confusion_matrix": [
+          [
+            846,
+            7,
+            127
+          ],
+          [
+            288,
+            8,
+            151
+          ],
+          [
+            231,
+            10,
+            366
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.6197802197802198,
+            "recall": 0.863265306122449,
+            "f1-score": 0.7215351812366738,
+            "support": 980.0
+          },
+          "Draw": {
+            "precision": 0.32,
+            "recall": 0.017897091722595078,
+            "f1-score": 0.03389830508474576,
+            "support": 447.0
+          },
+          "Away Win": {
+            "precision": 0.5683229813664596,
+            "recall": 0.6029654036243822,
+            "f1-score": 0.5851318944844125,
+            "support": 607.0
+          },
+          "accuracy": 0.599803343166175,
+          "macro avg": {
+            "precision": 0.5027010670488932,
+            "recall": 0.49470926715647545,
+            "f1-score": 0.44685512693527735,
+            "support": 2034.0
+          },
+          "weighted avg": {
+            "precision": 0.5385430998397523,
+            "recall": 0.599803343166175,
+            "f1-score": 0.5297109537546019,
+            "support": 2034.0
+          }
+        }
+      },
+      "test_raw": {
+        "accuracy": 0.6043,
+        "macro_precision": 0.488,
+        "macro_recall": 0.5063,
+        "macro_f1": 0.4586,
+        "per_class_f1": {
+          "home_win": 0.7283,
+          "draw": 0.0446,
+          "away_win": 0.603
+        },
+        "draw_recall": 0.0244,
+        "log_loss": 0.8685,
+        "brier_score": 0.5099,
+        "ece": 0.0159,
+        "confusion_matrix": [
+          [
+            1336,
+            33,
+            161
+          ],
+          [
+            465,
+            18,
+            254
+          ],
+          [
+            338,
+            20,
+            587
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.624590930341281,
+            "recall": 0.873202614379085,
+            "f1-score": 0.7282638321068411,
+            "support": 1530.0
+          },
+          "Draw": {
+            "precision": 0.2535211267605634,
+            "recall": 0.024423337856173677,
+            "f1-score": 0.04455445544554455,
+            "support": 737.0
+          },
+          "Away Win": {
+            "precision": 0.5858283433133733,
+            "recall": 0.6211640211640211,
+            "f1-score": 0.6029789419619929,
+            "support": 945.0
+          },
+          "accuracy": 0.6042963885429639,
+          "macro avg": {
+            "precision": 0.48798013347173924,
+            "recall": 0.5062633244664266,
+            "f1-score": 0.45859907650479287,
+            "support": 3212.0
+          },
+          "weighted avg": {
+            "precision": 0.5280438911194997,
+            "recall": 0.6042963885429639,
+            "f1-score": 0.5345253415133613,
+            "support": 3212.0
+          }
+        }
+      },
+      "test_calibrated": {
+        "accuracy": 0.604,
+        "macro_precision": 0.4815,
+        "macro_recall": 0.5059,
+        "macro_f1": 0.4556,
+        "per_class_f1": {
+          "home_win": 0.7272,
+          "draw": 0.0352,
+          "away_win": 0.6045
+        },
+        "draw_recall": 0.019,
+        "log_loss": 0.8764,
+        "brier_score": 0.5126,
+        "ece": 0.0329,
+        "confusion_matrix": [
+          [
+            1333,
+            29,
+            168
+          ],
+          [
+            467,
+            14,
+            256
+          ],
+          [
+            336,
+            16,
+            593
+          ]
+        ],
+        "classification_report": {
+          "Home Win": {
+            "precision": 0.6240636704119851,
+            "recall": 0.8712418300653595,
+            "f1-score": 0.7272231314784506,
+            "support": 1530.0
+          },
+          "Draw": {
+            "precision": 0.23728813559322035,
+            "recall": 0.018995929443690638,
+            "f1-score": 0.035175879396984924,
+            "support": 737.0
+          },
+          "Away Win": {
+            "precision": 0.5830875122910522,
+            "recall": 0.6275132275132275,
+            "f1-score": 0.6044852191641182,
+            "support": 945.0
+          },
+          "accuracy": 0.6039850560398505,
+          "macro avg": {
+            "precision": 0.4814797727654192,
+            "recall": 0.5059169956740925,
+            "f1-score": 0.4556280766798513,
+            "support": 3212.0
+          },
+          "weighted avg": {
+            "precision": 0.5232616658709791,
+            "recall": 0.6039850560398505,
+            "f1-score": 0.5323208425864567,
+            "support": 3212.0
+          }
+        }
+      }
+    }
+  },
+  "selected_classifier": "hist_gradient_boosting",
+  "draw_decision_multiplier": 1.75,
+  "draw_threshold_analysis": [
+    {
+      "draw_multiplier": 1.0,
+      "accuracy": 0.6071,
+      "macro_f1": 0.4442,
+      "draw_recall": 0.0,
+      "draw_f1": 0.0
+    },
+    {
+      "draw_multiplier": 1.25,
+      "accuracy": 0.6065,
+      "macro_f1": 0.4519,
+      "draw_recall": 0.0122,
+      "draw_f1": 0.0234
+    },
+    {
+      "draw_multiplier": 1.4,
+      "accuracy": 0.6024,
+      "macro_f1": 0.4834,
+      "draw_recall": 0.0814,
+      "draw_f1": 0.1283
+    },
+    {
+      "draw_multiplier": 1.75,
+      "accuracy": 0.5816,
+      "macro_f1": 0.5238,
+      "draw_recall": 0.2836,
+      "draw_f1": 0.2879
+    },
+    {
+      "draw_multiplier": 1.6,
+      "accuracy": 0.5953,
+      "macro_f1": 0.5184,
+      "draw_recall": 0.2076,
+      "draw_f1": 0.2478
+    }
+  ],
+  "goal_model_comparison": {
+    "poisson_xgb": {
+      "val_home_mae": 1.0181,
+      "val_away_mae": 0.8365,
+      "test_home": {
+        "mae": 1.0372,
+        "rmse": 1.3548,
+        "mean_actual": 1.6283,
+        "mean_predicted": 1.6652,
+        "residual_mean": -0.037,
+        "residual_std": 1.3543,
+        "by_year": {
+          "2024": {
+            "n": 1231,
+            "mae": 1.0128,
+            "rmse": 1.3092
+          },
+          "2025": {
+            "n": 1001,
+            "mae": 1.0721,
+            "rmse": 1.3995
+          },
+          "2026": {
+            "n": 980,
+            "mae": 1.032,
+            "rmse": 1.3645
+          }
+        }
+      },
+      "test_away": {
+        "mae": 0.8618,
+        "rmse": 1.1454,
+        "mean_actual": 1.1578,
+        "mean_predicted": 1.0925,
+        "residual_mean": 0.0654,
+        "residual_std": 1.1435,
+        "by_year": {
+          "2024": {
+            "n": 1231,
+            "mae": 0.8415,
+            "rmse": 1.0922
+          },
+          "2025": {
+            "n": 1001,
+            "mae": 0.8936,
+            "rmse": 1.2046
+          },
+          "2026": {
+            "n": 980,
+            "mae": 0.8548,
+            "rmse": 1.1486
+          }
+        }
+      }
+    },
+    "squared_xgb": {
+      "val_home_mae": 1.0226,
+      "val_away_mae": 0.8399,
+      "test_home": {
+        "mae": 1.0359,
+        "rmse": 1.3508,
+        "mean_actual": 1.6283,
+        "mean_predicted": 1.6708,
+        "residual_mean": -0.0425,
+        "residual_std": 1.3501,
+        "by_year": {
+          "2024": {
+            "n": 1231,
+            "mae": 1.0118,
+            "rmse": 1.3107
+          },
+          "2025": {
+            "n": 1001,
+            "mae": 1.0717,
+            "rmse": 1.3948
+          },
+          "2026": {
+            "n": 980,
+            "mae": 1.0296,
+            "rmse": 1.3546
+          }
+        }
+      },
+      "test_away": {
+        "mae": 0.8614,
+        "rmse": 1.1453,
+        "mean_actual": 1.1578,
+        "mean_predicted": 1.0954,
+        "residual_mean": 0.0624,
+        "residual_std": 1.1436,
+        "by_year": {
+          "2024": {
+            "n": 1231,
+            "mae": 0.8424,
+            "rmse": 1.0947
+          },
+          "2025": {
+            "n": 1001,
+            "mae": 0.892,
+            "rmse": 1.2003
+          },
+          "2026": {
+            "n": 980,
+            "mae": 0.8541,
+            "rmse": 1.15
+          }
+        }
+      }
+    }
+  },
+  "goal_historical_baseline": {
+    "test_home": {
+      "mae": 1.2272,
+      "rmse": 1.5624,
+      "mean_actual": 1.6283,
+      "mean_predicted": 1.6595,
+      "residual_mean": -0.0312,
+      "residual_std": 1.5621
+    },
+    "test_away": {
+      "mae": 0.9581,
+      "rmse": 1.3194,
+      "mean_actual": 1.1578,
+      "mean_predicted": 1.1055,
+      "residual_mean": 0.0524,
+      "residual_std": 1.3184
+    }
+  },
+  "selected_goal_model": "poisson_xgb",
+  "dixon_coles": {
+    "rho_grid": [
+      {
+        "rho": -0.2,
+        "val_log_loss": 0.8934
+      },
+      {
+        "rho": -0.15,
+        "val_log_loss": 0.8914
+      },
+      {
+        "rho": -0.1,
+        "val_log_loss": 0.8899
+      },
+      {
+        "rho": -0.05,
+        "val_log_loss": 0.8891
+      },
+      {
+        "rho": 0.0,
+        "val_log_loss": 0.8889
+      },
+      {
+        "rho": 0.05,
+        "val_log_loss": 0.8895
+      }
+    ],
+    "selected_rho": 0.0,
+    "blend_alpha_dc": 0.75,
+    "dixon_coles_only_test": {
+      "accuracy": 0.6068,
+      "macro_precision": 0.3994,
+      "macro_recall": 0.5043,
+      "macro_f1": 0.4436,
+      "per_class_f1": {
+        "home_win": 0.7303,
+        "draw": 0.0,
+        "away_win": 0.6006
+      },
+      "draw_recall": 0.0,
+      "log_loss": 0.8703,
+      "brier_score": 0.5104,
+      "ece": 0.0201,
+      "confusion_matrix": [
+        [
+          1358,
+          0,
+          172
+        ],
+        [
+          477,
+          0,
+          260
+        ],
+        [
+          354,
+          0,
+          591
+        ]
+      ],
+      "classification_report": {
+        "Home Win": {
+          "precision": 0.6203746002740977,
+          "recall": 0.8875816993464052,
+          "f1-score": 0.7303038451196558,
+          "support": 1530.0
+        },
+        "Draw": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 737.0
+        },
+        "Away Win": {
+          "precision": 0.5777126099706745,
+          "recall": 0.6253968253968254,
+          "f1-score": 0.600609756097561,
+          "support": 945.0
+        },
+        "accuracy": 0.6067870485678705,
+        "macro avg": {
+          "precision": 0.3993624034149241,
+          "recall": 0.5043261749144102,
+          "f1-score": 0.44363786707240555,
+          "support": 3212.0
+        },
+        "weighted avg": {
+          "precision": 0.4654768228025084,
+          "recall": 0.6067870485678705,
+          "f1-score": 0.5245769310539442,
+          "support": 3212.0
+        }
+      }
+    }
+  },
+  "final_ensemble_test": {
+    "accuracy": 0.5816,
+    "macro_precision": 0.5381,
+    "macro_recall": 0.5194,
+    "macro_f1": 0.5238,
+    "per_class_f1": {
+      "home_win": 0.7191,
+      "draw": 0.2879,
+      "away_win": 0.5646
+    },
+    "draw_recall": 0.2836,
+    "log_loss": 0.8683,
+    "brier_score": 0.5098,
+    "ece": 0.0162,
+    "confusion_matrix": [
+      [
+        1189,
+        251,
+        90
+      ],
+      [
+        368,
+        209,
+        160
+      ],
+      [
+        220,
+        255,
+        470
+      ]
+    ],
+    "classification_report": {
+      "Home Win": {
+        "precision": 0.6691052335396737,
+        "recall": 0.777124183006536,
+        "f1-score": 0.7190807378288478,
+        "support": 1530.0
+      },
+      "Draw": {
+        "precision": 0.2923076923076923,
+        "recall": 0.2835820895522388,
+        "f1-score": 0.2878787878787879,
+        "support": 737.0
+      },
+      "Away Win": {
+        "precision": 0.6527777777777778,
+        "recall": 0.4973544973544973,
+        "f1-score": 0.5645645645645646,
+        "support": 945.0
+      },
+      "accuracy": 0.5815691158156912,
+      "macro avg": {
+        "precision": 0.5380635678750479,
+        "recall": 0.5193535899710907,
+        "f1-score": 0.5238413634240668,
+        "support": 3212.0
+      },
+      "weighted avg": {
+        "precision": 0.5778445755125996,
+        "recall": 0.5815691158156912,
+        "f1-score": 0.5746804822722035,
+        "support": 3212.0
+      }
+    }
+  },
+  "final_ensemble_argmax_test": {
+    "accuracy": 0.6071,
+    "macro_precision": 0.3994,
+    "macro_recall": 0.5052,
+    "macro_f1": 0.4442,
+    "per_class_f1": {
+      "home_win": 0.7301,
+      "draw": 0.0,
+      "away_win": 0.6026
+    },
+    "draw_recall": 0.0,
+    "log_loss": 0.8683,
+    "brier_score": 0.5098,
+    "ece": 0.0162,
+    "confusion_matrix": [
+      [
+        1354,
+        0,
+        176
+      ],
+      [
+        476,
+        0,
+        261
+      ],
+      [
+        349,
+        0,
+        596
+      ]
+    ],
+    "classification_report": {
+      "Home Win": {
+        "precision": 0.6213859568609454,
+        "recall": 0.8849673202614379,
+        "f1-score": 0.7301159342140738,
+        "support": 1530.0
+      },
+      "Draw": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 737.0
+      },
+      "Away Win": {
+        "precision": 0.5769603097773476,
+        "recall": 0.6306878306878307,
+        "f1-score": 0.60262891809909,
+        "support": 945.0
+      },
+      "accuracy": 0.6070983810709838,
+      "macro avg": {
+        "precision": 0.3994487555460977,
+        "recall": 0.5052183836497562,
+        "f1-score": 0.444248284104388,
+        "support": 3212.0
+      },
+      "weighted avg": {
+        "precision": 0.4657372374647696,
+        "recall": 0.6070983810709838,
+        "f1-score": 0.5250814778801909,
+        "support": 3212.0
+      }
+    }
+  },
+  "walk_forward_cv": [
+    {
+      "fold": "2018-2019",
+      "train_n": 24166,
+      "test_n": 2091,
+      "accuracy": 0.5925,
+      "macro_f1": 0.4599,
+      "log_loss": 0.8713,
+      "brier_score": 0.5128
+    },
+    {
+      "fold": "2020-2021",
+      "train_n": 26257,
+      "test_n": 1471,
+      "accuracy": 0.6193,
+      "macro_f1": 0.4829,
+      "log_loss": 0.8404,
+      "brier_score": 0.4942
+    },
+    {
+      "fold": "2022-2023",
+      "train_n": 27728,
+      "test_n": 2034,
+      "accuracy": 0.5939,
+      "macro_f1": 0.4438,
+      "log_loss": 0.8898,
+      "brier_score": 0.5218
+    },
+    {
+      "fold": "2024-2026",
+      "train_n": 29762,
+      "test_n": 3212,
+      "accuracy": 0.6074,
+      "macro_f1": 0.4535,
+      "log_loss": 0.8673,
+      "brier_score": 0.5094
+    }
+  ]
+}

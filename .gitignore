@@ -1,0 +1,42 @@
+# Python / Environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Credentials & Secrets
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+
+# Legacy oversized model binaries & scratch files
+*.pkl
+/numbers.txt
+/prediction_tests.txt
+/generator.py
+/check_model_features.py
+/checker.py
+
+# Redundant legacy root/archive CSVs (canonical data lives in data/raw/ & data/processed/)
+/results.csv
+/processed_results.csv
+/elo_results.csv
+/form_results.csv
+/goals_results.csv
+/h2h_results.csv
+/competition_results.csv
+/recency_results.csv
+/team_ratings.csv
+/team_stats.csv
+/archive/h2h_results.csv

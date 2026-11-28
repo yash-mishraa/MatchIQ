@@ -1,0 +1,48 @@
+{
+  "source": "github:https://raw.githubusercontent.com/martj42/international_results/master/results.csv",
+  "updated_at": "2026-11-28T15:05:32.544704+00:00",
+  "summary": {
+    "initial_rows": 50093,
+    "invalid_dates_dropped": 0,
+    "unplayed_or_missing_scores_dropped": 0,
+    "invalid_scores_dropped": 0,
+    "self_matches_dropped": 0,
+    "duplicates_removed": 1,
+    "clean_rows": 50092,
+    "date_min": "1872-11-30",
+    "date_max": "2026-11-17",
+    "unique_teams": 337,
+    "unique_tournaments": 227
+  },
+  "feature_columns": [
+    "home_elo",
+    "away_elo",
+    "elo_diff",
+    "abs_elo_diff",
+    "home_elo_win_prob",
+    "home_elo_trend",
+    "away_elo_trend",
+    "home_form",
+    "away_form",
+    "form_diff",
+    "neutral",
+    "home_avg_goals_scored",
+    "away_avg_goals_scored",
+    "home_avg_goals_conceded",
+    "away_avg_goals_conceded",
+    "goal_attack_diff",
+    "goal_defense_diff",
+    "h2h_home_wins",
+    "h2h_away_wins",
+    "h2h_draws",
+    "h2h_diff",
+    "home_advantage",
+    "away_advantage",
+    "venue_diff"
+  ],
+  "outputs": {
+    "clean_matches": "data/processed/matches_clean.csv",
+    "features": "data/processed/matches_features.csv",
+    "team_snapshots": "data/processed/team_snapshots.csv"
+  }
+}
