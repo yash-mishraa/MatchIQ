@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "trained_at": "2026-11-30T18:57:35.015686+00:00",
+  "trained_at": "2026-12-07T19:00:41.016720+00:00",
   "feature_columns": [
     "home_elo",
     "away_elo",
